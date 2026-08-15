@@ -52,7 +52,7 @@ fi
 clear
 #downloading assets
 arch=$(architecture)
-wget -O "/usr/bin/wgcf" https://github.com/ViRb3/wgcf/releases/download/v2.2.31/wgcf_2.2.31_linux_$arch
+wget -O "/usr/bin/wgcf" https://github.com/ViRb3/wgcf/releases/download/v2.2.32/wgcf_2.2.32_linux_$arch
 chmod +x /usr/bin/wgcf
 
 
